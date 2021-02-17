@@ -8,7 +8,7 @@ Seinni vidjoið, https://www.youtube.com/watch?v=uUWjsLxpP8E
 2. 
 Spurning 1. Því það  stoppar jafnstrauminn meðan þeir leyfa varstraumi að líða.
 Spurning 2. Hann snýr sér 180 gráður.
-Spurning 3. Arduino map () virkninn sem endurkortar númer frá einu sviði til annars. Svo, undir línunni breytist lesturinn til að tákna hornið á milli 0 og 180 gráður.
+ Spurning 3. Arduino map () virkninn sem endurkortar númer frá einu sviði til annars. Svo, undir línunni breytist lesturinn til að tákna hornið á milli 0 og 180 gráður.
 
 
 5.3
