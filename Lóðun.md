@@ -1,5 +1,2 @@
-file:///C:/Users/gabri/OneDrive/Dokumenty/Lightshot/Screenshot_35.png
-
-
-
-file:///C:/Users/gabri/OneDrive/Dokumenty/Lightshot/Screenshot_34.png
+![](https://github.com/dkdjf/V21-1/blob/main/154429300_709185999747014_7834556895778452843_n.jpg)
+![](https://github.com/dkdjf/V21-1/blob/main/154585963_180293887206462_3111795528852065492_n.jpg)
